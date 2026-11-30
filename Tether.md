@@ -1,0 +1,2 @@
+# Tether (remote login) - design
+Caldera's own secure remote shell and file copy, deliberately not SSH-compatible: X25519 key exchange, Ed25519 identities, ChaCha20-Poly1305 transport, HKDF/SHA-256. Public-key auth by default, one fixed suite. Done so far: the primitives (all checked against RFC vectors and an independent implementation). Still needed: the handshake, `poll`, a terminal device, a random source. Full design: `docs/TETHER.md`.

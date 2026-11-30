@@ -1,0 +1,2 @@
+# Updates
+`update check | apply | status | rollback | auto` (config in `/ETC/UPDATE.CFG`, trust key in `/ETC/UPDATE.KEY`). Manifests are Ed25519-signed; files are downloaded to a staging area and verified by size and SHA-256 before anything is replaced; the swap is journalled with backups so a failure or interruption rolls back. Automatic mode (`auto=off|check|apply`) is opt-in. Limits: user-space files only, plain HTTP (TLS is not built yet), no key rotation yet. Full design: `docs/UPDATES.md`.
